@@ -10,7 +10,7 @@ A simple static website served by Nginx in Docker.
 4. Push code to your GitHub repo and watch Jenkins build and push the Docker image.
 5. Run the Docker image locally:
    ```sh
-   docker run -p 8080:80 sage17rebirth/nginx-static-site:latest
+   docker run -p 8080:80 kopalv18/nginx-static-site:latest
    ```
    Visit [http://localhost:8080](http://localhost:8080)
 
@@ -46,10 +46,10 @@ You can install plugins from Jenkins > Manage Jenkins > Manage Plugins.
      - Pushes the image to Docker Hub
 
 3. **Docker Hub**
-   - The image is available at: `https://hub.docker.com/r/sage17rebirth/nginx-static-site`
+   - The image is available at: `https://hub.docker.com/r/kopalv18/nginx-static-site`
 
 4. **GitHub Repo**
-   - Source code: `https://github.com/SAGE-Rebirth/nginx-static-site`
+   - Source code: `https://github.com/kopalv18/nginx-static-site`
 
 
 ## How to run locally

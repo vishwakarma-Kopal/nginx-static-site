@@ -5,7 +5,7 @@ pipeline {
     environment {
         DOCKERHUB_CREDENTIALS = credentials('dockerhub-credentials-id')
         GITHUB_TOKEN = credentials('gh-token')
-        DOCKERHUB_REPO = 'sage17rebirth/nginx-static-site'
+        DOCKERHUB_REPO = 'vishwakarma-Kopal/nginx-static-site'
         GITHUB_REPO = 'nginx-static-site'
         TAG = 'latest'
     }
@@ -18,7 +18,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 git(
-                    url: "https://github.com/SAGE-Rebirth/${GITHUB_REPO}.git",
+                    url: "https://github.com/vishwakarma-Kopal/${GITHUB_REPO}.git",
                     branch: 'main',
                     credentialsId: 'gh-token'
                 )
